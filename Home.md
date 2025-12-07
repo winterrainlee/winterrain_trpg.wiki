@@ -1,1 +1,10 @@
-Welcome to the winterrain_trpg wiki!
+## 왜 만들었냐
+- 활자 및 서사 중독자인 나에게 LLM으로 즐길 수 있는 가장 적절한 놀이
+- 동시에 LLM 사용법을 익힐 수 있는 기회
+
+## Last update version: v1.5 (251207)
+- 프롬프트 경량화 위한 JSON field name 간략화
+- PC 및 NPC 말투 일관성 유지 위한 JSON field 추가
+- 서술 시점 변경 (2인칭 → 3인칭) 및 시점/정보 비대칭 규칙 신설
+- 설정 모드 개선
+
